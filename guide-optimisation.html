@@ -4,394 +4,433 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide d'optimisation Windows 10 &amp; 11 — Checklist gratuite | Jacques Tirot</title>
     <meta name="description"
-        content="Guide ultime pour optimiser Windows 10/11 : boost FPS, nettoyage, démarrage rapide et maintenance. Les meilleures astuces pour un PC performant.">
-    <meta name="keywords"
-        content="optimisation windows, boost fps, pc lent, nettoyage pc, maintenance ordinateur, windows 11 lent, accélérer pc, suppression bloatware">
-    <meta name="author" content="PC sur Mesure">
-    <meta property="og:title" content="Guide Optimisation Windows & Maintenance PC | PC Pro">
-    <meta property="og:description"
-        content="Les meilleures astuces pour booster votre PC : FPS, Démarrage, Nettoyage. Simple et efficace.">
-    <meta property="og:type" content="article">
-    <meta property="og:image" content="images/setup1.jfif">
+        content="Checklist interactive de 9 vérifications concrètes pour nettoyer et régler Windows 10/11 sans logiciel douteux : démarrage, fichiers temporaires, 144 Hz, Mode Jeu, DNS et pilotes.">
+    <meta name="author" content="Jacques Tirot">
+    <meta name="google-site-verification" content="jKaFR0q-_-6tGr4zbRWIAjlNYF6Yvpjjh0VHNyRGQ-E">
+    <link rel="canonical" href="https://djaxxx.github.io/montage-pc/guide-optimisation.html">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
 
-    <title>Guide Optimisation Windows & Maintenance PC | PC Pro</title>
+    <meta property="og:title" content="Guide d'optimisation Windows 10 &amp; 11 — Checklist gratuite">
+    <meta property="og:description"
+        content="9 vérifications simples et honnêtes pour un PC plus réactif, sans logiciel magique ni mythe gaming.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://djaxxx.github.io/montage-pc/guide-optimisation.html">
+    <meta property="og:image" content="https://djaxxx.github.io/montage-pc/images/og-cover.jpg">
+    <meta property="og:locale" content="fr_FR">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
-    <!-- Google Search Console -->
-    <meta name="google-site-verification" content="jKaFR0q-_-6tGr4zbRWIAjlNYF6Yvpjjh0VHNyRGQ-E" />
 
-    <!-- FAQ Schema for Rich Snippets -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": [{
-        "@type": "Question",
-        "name": "Comment accélérer le démarrage de Windows ?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Désactivez les programmes inutiles dans le Gestionnaire des tâches (Ctrl+Shift+Echap) > onglet Applications de démarrage."
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Comment accélérer le démarrage de Windows 10 ou 11 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ouvrez le Gestionnaire des tâches (Ctrl + Maj + Échap), onglet Applications de démarrage, puis désactivez les logiciels inutiles au lancement comme Discord, Steam, Epic ou Teams."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment nettoyer les fichiers temporaires sans risque ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Appuyez sur Win + R, tapez %temp%, supprimez le contenu et ignorez les fichiers signalés en cours d'utilisation. Vous pouvez aussi lancer cleanmgr ou activer l'Assistant stockage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quel mode d'alimentation choisir sur un PC récent ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sur la majorité des processeurs Intel 12e à 14e génération et AMD Ryzen récents, le mode Équilibré gère correctement la montée en fréquence et le repos. Le mode Performances optimales reste à tester uniquement sur des tours fixes plus anciennes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Changer les DNS pour 1.1.1.1 réduit-il vraiment le ping en jeu ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Les DNS Cloudflare (1.1.1.1 / 1.0.0.1) accélèrent la résolution des noms de domaine et peuvent améliorer la confidentialité, mais ne baissent pas le ping une fois connecté au serveur de jeu."
+          }
         }
-      }, {
-        "@type": "Question",
-        "name": "Comment nettoyer les fichiers inutiles sur PC ?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Utilisez la commande %temp% dans Exécuter (Win+R) et supprimez tous les fichiers temporaires pour libérer de l'espace."
-        }
-      }, {
-        "@type": "Question",
-        "name": "Comment améliorer les FPS en jeu sur Windows ?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Activez le mode 'Performances optimales' dans les options d'alimentation et réglez votre écran sur sa fréquence de rafraîchissement maximale (144Hz/165Hz)."
-        }
-      }, {
-        "@type": "Question",
-        "name": "Comment rendre son PC plus réactif ?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Désactivez les effets visuels et animations dans les paramètres système avancés (sysdm.cpl) pour une interface Windows instantanée."
-        }
-      }, {
-        "@type": "Question",
-        "name": "Faut-il activer le Mode Jeu sous Windows ?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Oui, activez le 'Mode Jeu' dans les paramètres pour que Windows priorise vos jeux et mette en pause les tâches de fond."
-        }
-      }, {
-        "@type": "Question",
-        "name": "Comment réduire son ping (latence) ?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Changez vos serveurs DNS pour ceux de Cloudflare (1.1.1.1) ou Google (8.8.8.8) via les propriétés réseau (ncpa.cpl)."
-        }
-      }]
+      ]
     }
     </script>
 </head>
 
 <body>
-    <div class="cursor-particle-container"></div>
-    <header class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="logo">PC<span class="highlight">Pro</span></a>
-            <nav>
-                <ul class="nav-menu">
-                    <li><a href="guide-optimisation.html" class="nav-link btn-nav-highlight">Guide</a></li>
-                    <li><a href="index.html" class="nav-link">Accueil</a></li>
-                    <li><a href="index.html#services" class="nav-link">Services</a></li>
-                    <li><a href="index.html#realisations" class="nav-link">Réalisations</a></li>
-                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+    <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="PC sur mesure — Accueil">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span class="brand-name">PC sur mesure</span>
+                <span class="brand-city">Bordeaux</span>
+            </a>
+
+            <nav class="site-nav" aria-label="Navigation principale">
+                <ul class="nav-links">
+                    <li><a href="index.html#prestations" class="nav-link">Prestations</a></li>
+                    <li><a href="index.html#montages" class="nav-link">Montages</a></li>
+                    <li><a href="index.html#methode" class="nav-link">Méthode</a></li>
+                    <li><a href="guide-optimisation.html" class="nav-link" aria-current="page">Guide Windows</a></li>
                 </ul>
+                <a href="index.html#contact" class="btn btn-primary btn-compact nav-cta">Parler de mon projet</a>
             </nav>
-            <button class="mobile-menu-btn" aria-label="Menu">
-                <span></span>
-                <span></span>
-                <span></span>
+
+            <button type="button" class="menu-toggle" id="menu-open" aria-haspopup="dialog"
+                aria-controls="mobile-drawer" aria-expanded="false">
+                Menu
             </button>
         </div>
     </header>
 
-    <main>
-        <section class="hero guide-hero">
-            <div class="hero-bg-elements">
-                <div class="circle circle-1"></div>
-                <div class="circle circle-2"></div>
+    <dialog id="mobile-drawer" class="mobile-drawer" aria-label="Menu mobile">
+        <div class="mobile-drawer-inner">
+            <div class="mobile-drawer-top">
+                <span class="brand-name">PC sur mesure</span>
+                <button type="button" class="dialog-close" id="menu-close" aria-label="Fermer le menu">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 6l12 12M18 6L6 18" />
+                    </svg>
+                </button>
             </div>
-            <div class="hero-overlay"></div>
-            <div class="hero-content">
-                <h1 class="hero-title-large">
-                    <span class="gradient-text">GUIDE</span>
-                    <span class="white-text">OPTIMISATION</span>
-                </h1>
-                <p class="hero-subtitle">Les bons réflexes pour un PC durable et performant.</p>
+            <ul class="mobile-drawer-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#prestations">Prestations</a></li>
+                <li><a href="index.html#montages">Montages</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-drawer-footer">
+                <a href="index.html#contact" class="btn btn-primary">Parler de mon projet</a>
+                <a href="mailto:jacques.tirot@outlook.com" class="prose-link mono">jacques.tirot@outlook.com</a>
+            </div>
+        </div>
+    </dialog>
 
-                <!-- Quick Stats Bar -->
-                <div class="hero-stats-bar">
-                    <div class="stat-badge">
-                        <i class="fa-solid fa-bolt"></i>
-                        <span>Boost FPS</span>
+    <main id="main">
+        <section class="guide-header" aria-labelledby="guide-title">
+            <div class="container guide-header-grid">
+                <div>
+                    <p class="eyebrow">Guide pratique · Windows 10 &amp; 11</p>
+                    <h1 id="guide-title">9 vérifications pour retrouver un PC réactif</h1>
+                    <p class="hero-lead">
+                        Aucun logiciel « nettoyeur miracle » à installer. Uniquement les réglages natifs de Windows qui
+                        valent la peine d'être vérifiés, avec les nuances qu'on oublie souvent de préciser.
+                    </p>
+                </div>
+
+                <aside class="guide-progress-card" aria-label="Progression de la checklist">
+                    <div class="progress-row">
+                        <span class="mono" id="progress-label">0 / 9 effectués</span>
+                        <span class="eyebrow">Sauvegarde locale</span>
                     </div>
-                    <div class="stat-badge">
-                        <i class="fa-solid fa-shield-halved"></i>
-                        <span>Sécurité</span>
+                    <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="9"
+                        aria-valuenow="0" id="progress-bar" aria-labelledby="progress-label">
+                        <div class="progress-fill" id="progress-fill"></div>
                     </div>
-                    <div class="stat-badge">
-                        <i class="fa-regular fa-clock"></i>
-                        <span>10 min / mois</span>
+                    <div class="checklist-controls">
+                        <button type="button" class="btn btn-secondary btn-compact" id="share-guide-btn">Copier le lien</button>
+                        <button type="button" class="text-link-action" id="reset-checklist-btn">Tout décocher</button>
                     </div>
+                    <p id="guide-toast" class="field-hint" role="status" aria-live="polite"></p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section section-tight section-surface" aria-label="Checklist interactive">
+            <div class="container">
+                <div class="checklist" id="checklist">
+
+                    <article class="check-row" data-step="startup">
+                        <div class="check-toggle-col">
+                            <label class="check-label-wrap">
+                                <span class="sr-only">Marquer l'étape 1 comme faite</span>
+                                <input type="checkbox" class="check-box" data-check="startup">
+                            </label>
+                            <span class="mono field-hint">01</span>
+                        </div>
+                        <div class="check-main">
+                            <div class="check-head">
+                                <h2>Désactiver les applications inutiles au démarrage</h2>
+                                <span class="check-meta"><span>2 min</span><span>1× / mois</span></span>
+                            </div>
+                            <p class="check-lead">Beaucoup de logiciels s'ajoutent tout seuls au démarrage et ralentissent
+                                les premières minutes sur le bureau.</p>
+                            <ol class="step-ol">
+                                <li>Ouvrez le Gestionnaire des tâches avec <kbd>Ctrl</kbd> + <kbd>Maj</kbd> + <kbd>Échap</kbd>.</li>
+                                <li>Allez dans <strong>Applications de démarrage</strong> (ou « Démarrage » sur Windows 10).</li>
+                                <li>Désactivez ce dont vous n'avez pas besoin dès l'allumage : Discord, Steam, Epic Games,
+                                    Spotify, Teams ou OneDrive si vous ne les utilisez pas aussitôt.</li>
+                            </ol>
+                            <p class="note-honest">Laissez actifs l'antivirus Windows, l'audio et les pilotes de votre
+                                clavier ou souris si vous utilisez leurs profils.</p>
+                        </div>
+                    </article>
+
+                    <article class="check-row" data-step="temp">
+                        <div class="check-toggle-col">
+                            <label class="check-label-wrap">
+                                <span class="sr-only">Marquer l'étape 2 comme faite</span>
+                                <input type="checkbox" class="check-box" data-check="temp">
+                            </label>
+                            <span class="mono field-hint">02</span>
+                        </div>
+                        <div class="check-main">
+                            <div class="check-head">
+                                <h2>Nettoyer les fichiers temporaires</h2>
+                                <span class="check-meta"><span>2 min</span><span>1× / mois</span></span>
+                            </div>
+                            <p class="check-lead">Les installateurs et navigateurs laissent parfois plusieurs gigaoctets
+                                derrière eux. Un SSD presque plein ralentit nettement.</p>
+                            <ol class="step-ol">
+                                <li>Appuyez sur <kbd>Win</kbd> + <kbd>R</kbd>, tapez
+                                    <span class="cmd-chip"><code>%temp%</code><button type="button" class="copy-cmd-btn" data-copy="%temp%" aria-label="Copier %temp%">Copier</button></span>
+                                    puis validez.</li>
+                                <li>Sélectionnez tout (<kbd>Ctrl</kbd> + <kbd>A</kbd>), supprimez, puis videz la corbeille.</li>
+                                <li>Vous pouvez aussi lancer
+                                    <span class="cmd-chip"><code>cleanmgr</code><button type="button" class="copy-cmd-btn" data-copy="cleanmgr" aria-label="Copier cleanmgr">Copier</button></span>
+                                    pour vider le cache des anciennes mises à jour Windows.</li>
+                            </ol>
+                            <p class="note-honest">Si Windows refuse de supprimer quelques fichiers « ouverts dans un
+                                autre programme », cliquez simplement sur Ignorer : c'est tout à fait normal.</p>
+                        </div>
+                    </article>
+
+                    <article class="check-row" data-step="updates">
+                        <div class="check-toggle-col">
+                            <label class="check-label-wrap">
+                                <span class="sr-only">Marquer l'étape 3 comme faite</span>
+                                <input type="checkbox" class="check-box" data-check="updates">
+                            </label>
+                            <span class="mono field-hint">03</span>
+                        </div>
+                        <div class="check-main">
+                            <div class="check-head">
+                                <h2>Mettre à jour Windows et le pilote graphique proprement</h2>
+                                <span class="check-meta"><span>5 min</span><span>1× / mois</span></span>
+                            </div>
+                            <p class="check-lead">Les correctifs de sécurité passent par Windows Update, mais les pilotes
+                                graphiques gagnent à être récupérés directement chez le fabricant.</p>
+                            <ol class="step-ol">
+                                <li>Ouvrez <strong>Paramètres &gt; Windows Update</strong> et installez les mises à jour
+                                    principales.</li>
+                                <li>Pour la carte graphique, téléchargez la dernière version stable depuis le site officiel
+                                    NVIDIA, AMD ou Intel.</li>
+                            </ol>
+                            <p class="note-honest">Évitez de cocher à l'aveugle toutes les « mises à jour facultatives »
+                                de pilotes proposées par Windows Update : certaines remplacent un pilote récent par une
+                                version plus ancienne.</p>
+                        </div>
+                    </article>
+
+                    <article class="check-row" data-step="refresh">
+                        <div class="check-toggle-col">
+                            <label class="check-label-wrap">
+                                <span class="sr-only">Marquer l'étape 4 comme faite</span>
+                                <input type="checkbox" class="check-box" data-check="refresh">
+                            </label>
+                            <span class="mono field-hint">04</span>
+                        </div>
+                        <div class="check-main">
+                            <div class="check-head">
+                                <h2>Vérifier la fréquence de l'écran (60 Hz vers 144 / 165 / 240 Hz)</h2>
+                                <span class="check-meta"><span>30 s</span><span>1 fois</span></span>
+                            </div>
+                            <p class="check-lead">C'est l'oubli le plus courant après un montage ou un changement de câble :
+                                Windows laisse très souvent un écran rapide bloqué à 60 Hz.</p>
+                            <ol class="step-ol">
+                                <li>Clic droit sur le bureau &gt; <strong>Paramètres d'affichage</strong>.</li>
+                                <li>Ouvrez <strong>Paramètres d'affichage avancés</strong>.</li>
+                                <li>Dans <strong>Choisir une fréquence d'actualisation</strong>, sélectionnez la valeur
+                                    maximale supportée par votre moniteur.</li>
+                            </ol>
+                        </div>
+                    </article>
+
+                    <article class="check-row" data-step="power">
+                        <div class="check-toggle-col">
+                            <label class="check-label-wrap">
+                                <span class="sr-only">Marquer l'étape 5 comme faite</span>
+                                <input type="checkbox" class="check-box" data-check="power">
+                            </label>
+                            <span class="mono field-hint">05</span>
+                        </div>
+                        <div class="check-main">
+                            <div class="check-head">
+                                <h2>Choisir le bon mode d'alimentation</h2>
+                                <span class="check-meta"><span>1 min</span><span>1 fois</span></span>
+                            </div>
+                            <p class="check-lead">Le panneau de gestion d'alimentation est accessible via
+                                <span class="cmd-chip"><code>powercfg.cpl</code><button type="button" class="copy-cmd-btn" data-copy="powercfg.cpl" aria-label="Copier powercfg.cpl">Copier</button></span>.</p>
+                            <ol class="step-ol">
+                                <li>Sur un <strong>PC fixe récent</strong> (AMD Ryzen ou Intel Core 12e–14e gén.) et sur
+                                    un <strong>PC portable</strong>, gardez le mode <strong>Équilibré</strong>.</li>
+                                <li>Sur un PC fixe ancien branché sur secteur, vous pouvez comparer avec
+                                    <strong>Performances élevées</strong> si vous constatez des baisses de fréquence.</li>
+                            </ol>
+                            <p class="note-honest">Contrairement à une idée répandue, forcer « Performances optimales »
+                                sur un CPU moderne maintient la tension inutilement haute au repos sans gain notable en
+                                jeu.</p>
+                        </div>
+                    </article>
+
+                    <article class="check-row" data-step="gamemode">
+                        <div class="check-toggle-col">
+                            <label class="check-label-wrap">
+                                <span class="sr-only">Marquer l'étape 6 comme faite</span>
+                                <input type="checkbox" class="check-box" data-check="gamemode">
+                            </label>
+                            <span class="mono field-hint">06</span>
+                        </div>
+                        <div class="check-main">
+                            <div class="check-head">
+                                <h2>Activer le Mode Jeu Windows</h2>
+                                <span class="check-meta"><span>30 s</span><span>1 fois</span></span>
+                            </div>
+                            <p class="check-lead">Il empêche Windows Update de lancer une installation ou un redémarrage
+                                pendant une partie plein écran.</p>
+                            <ol class="step-ol">
+                                <li>Ouvrez les paramètres (<kbd>Win</kbd> + <kbd>I</kbd>).</li>
+                                <li>Allez dans <strong>Jeux &gt; Mode Jeu</strong>.</li>
+                                <li>Assurez-vous que l'option est sur <strong>Activé</strong>.</li>
+                            </ol>
+                        </div>
+                    </article>
+
+                    <article class="check-row" data-step="gamebar">
+                        <div class="check-toggle-col">
+                            <label class="check-label-wrap">
+                                <span class="sr-only">Marquer l'étape 7 comme faite</span>
+                                <input type="checkbox" class="check-box" data-check="gamebar">
+                            </label>
+                            <span class="mono field-hint">07</span>
+                        </div>
+                        <div class="check-main">
+                            <div class="check-head">
+                                <h2>Alléger les captures en arrière-plan (Game Bar &amp; overlays)</h2>
+                                <span class="check-meta"><span>1 min</span><span>1 fois</span></span>
+                            </div>
+                            <p class="check-lead">L'enregistrement vidéo permanent en fond consomme du disque et parfois
+                                quelques images par seconde sur les machines modestes.</p>
+                            <ol class="step-ol">
+                                <li>Dans <strong>Paramètres &gt; Jeux &gt; Captures</strong>, coupez l'enregistrement en
+                                    arrière-plan si vous ne sauvegardez pas vos clips.</li>
+                                <li>Faites de même pour les overlays superflus que vous n'ouvrez jamais (Discord,
+                                    Steam, logiciel périphérique).</li>
+                            </ol>
+                            <p class="note-honest">Exception importante : sur un processeur AMD double-CCD
+                                (7900X3D, 7950X3D, 9950X3D), laissez la Xbox Game Bar installée et active, car Windows
+                                s'en sert pour ranger le jeu sur les bons cœurs.</p>
+                        </div>
+                    </article>
+
+                    <article class="check-row" data-step="dns">
+                        <div class="check-toggle-col">
+                            <label class="check-label-wrap">
+                                <span class="sr-only">Marquer l'étape 8 comme faite</span>
+                                <input type="checkbox" class="check-box" data-check="dns">
+                            </label>
+                            <span class="mono field-hint">08</span>
+                        </div>
+                        <div class="check-main">
+                            <div class="check-head">
+                                <h2>Passer sur un DNS rapide (1.1.1.1)</h2>
+                                <span class="check-meta"><span>2 min</span><span>1 fois</span></span>
+                            </div>
+                            <p class="check-lead">Si les DNS de votre box répondent lentement, remplacer l'adresse peut
+                                rendre la navigation web plus vive et plus privée.</p>
+                            <ol class="step-ol">
+                                <li>Appuyez sur <kbd>Win</kbd> + <kbd>R</kbd>, tapez
+                                    <span class="cmd-chip"><code>ncpa.cpl</code><button type="button" class="copy-cmd-btn" data-copy="ncpa.cpl" aria-label="Copier ncpa.cpl">Copier</button></span>
+                                    puis validez.</li>
+                                <li>Clic droit sur votre carte active (Ethernet ou Wi-Fi) &gt; <strong>Propriétés</strong> &gt;
+                                    <strong>Protocole Internet version 4 (TCP/IPv4)</strong>.</li>
+                                <li>Renseignez en serveur DNS préféré <code>1.1.1.1</code> et auxiliaire
+                                    <code>1.0.0.1</code> (Cloudflare).</li>
+                            </ol>
+                            <p class="note-honest">Précision honnête : un DNS ne baisse pas votre ping en jeu une fois
+                                connecté au serveur. Pour le ping, le câble Ethernet compte bien davantage que le Wi-Fi.</p>
+                        </div>
+                    </article>
+
+                    <article class="check-row" data-step="visuals">
+                        <div class="check-toggle-col">
+                            <label class="check-label-wrap">
+                                <span class="sr-only">Marquer l'étape 9 comme faite</span>
+                                <input type="checkbox" class="check-box" data-check="visuals">
+                            </label>
+                            <span class="mono field-hint">09</span>
+                        </div>
+                        <div class="check-main">
+                            <div class="check-head">
+                                <h2>Réduire les animations Windows sur les petites configurations</h2>
+                                <span class="check-meta"><span>1 min</span><span>1 fois</span></span>
+                            </div>
+                            <p class="check-lead">Utile surtout sur un PC portable ancien : les fenêtres s'ouvrent sans
+                                effet de fondu ni ombre superflue.</p>
+                            <ol class="step-ol">
+                                <li>Appuyez sur <kbd>Win</kbd> + <kbd>R</kbd>, tapez
+                                    <span class="cmd-chip"><code>sysdm.cpl</code><button type="button" class="copy-cmd-btn" data-copy="sysdm.cpl" aria-label="Copier sysdm.cpl">Copier</button></span>
+                                    puis validez.</li>
+                                <li>Onglet <strong>Paramètres système avancés</strong> &gt; section
+                                    <strong>Performances</strong> &gt; <strong>Paramètres</strong>.</li>
+                                <li>Choisissez <strong>Ajuster afin d'obtenir les meilleures performances</strong>, puis
+                                    recochez <em>Lisser les polices écran</em> et <em>Afficher des miniatures</em> pour
+                                    garder une lecture confortable.</li>
+                            </ol>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <section class="guide-content">
-            <div class="container mobile-padding">
-                <div class="guide-intro">
-                    <p>Entretenir son PC ne devrait pas être compliqué. Voici les gestes simples à faire régulièrement
-                        pour garder une machine rapide et saine.</p>
-                </div>
-
-                <div class="faq-grid">
-                    <!-- Tip 1: Startup Apps -->
-                    <div class="faq-card">
-
-                        <div class="faq-header">
-                            <div class="icon-box"><i class="fa-solid fa-rocket"></i></div>
-                            <h3>PC lent au démarrage ?</h3>
-                        </div>
-                        <div class="card-meta">
-                            <span class="meta-badge time"><i class="fa-regular fa-clock"></i> 2 min</span>
-                            <span class="meta-badge freq"><i class="fa-solid fa-rotate-right"></i> 1x / mois</span>
-                        </div>
-                        <div class="faq-body">
-                            <p>Des logiciels inutiles se lancent souvent tout seuls.</p>
-                            <div class="solution-steps">
-                                <ol>
-                                    <li>Faites <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>ECHAP</kbd> pour ouvrir le
-                                        Gestionnaire des tâches.</li>
-                                    <li>Allez dans l'onglet <strong>Applications de démarrage</strong>.</li>
-                                    <li><strong>Désactivez</strong> tout ce qui n'est pas essentiel (Spotify, Steam,
-                                        Cortana...).</li>
-                                </ol>
-                            </div>
-                        </div>
+        <section class="section section-tight" aria-labelledby="guide-next-title">
+            <div class="container">
+                <div class="guide-band">
+                    <div>
+                        <p class="eyebrow">Et si ça ralentit encore ?</p>
+                        <h2 id="guide-next-title">Quand le souci n'est plus logiciel</h2>
+                        <p>Si le ventilateur reste bruyant au repos, si le PC s'éteint en charge ou met plusieurs minutes
+                            à ouvrir un dossier après ces 9 points, la cause est souvent matérielle : poussière, pâte
+                            thermique sèche, SSD fatigué ou ancien disque dur mécanique.</p>
                     </div>
-
-                    <!-- Tip 2: Temp Files -->
-                    <div class="faq-card">
-                        <div class="faq-header">
-                            <div class="icon-box"><i class="fa-solid fa-trash-can"></i></div>
-                            <h3>Temps de chargement long&nbsp;?</h3>
-                        </div>
-                        <div class="card-meta">
-                            <span class="meta-badge time"><i class="fa-regular fa-clock"></i> 1 min</span>
-                            <span class="meta-badge freq"><i class="fa-solid fa-rotate-right"></i> 1x / semaine</span>
-                        </div>
-                        <div class="faq-body">
-                            <p>Windows accumule des fichiers temporaires qui prennent de la place pour rien.</p>
-                            <div class="solution-steps">
-                                <ol>
-                                    <li>Appuyez sur <kbd>Windows</kbd> + <kbd>R</kbd>.</li>
-                                    <li>Tapez <span class="code-wrapper"><code>%temp%</code><button class="copy-btn"
-                                                aria-label="Copier" data-copy="%temp%"><i
-                                                    class="fa-regular fa-copy"></i></button></span> et validez.</li>
-                                    <li>Sélectionnez tout (<kbd>CTRL</kbd> + <kbd>A</kbd>) et
-                                        <strong>supprimez</strong>.
-                                    </li>
-                                    <li>Videz votre corbeille.</li>
-                                </ol>
-                            </div>
-                        </div>
+                    <div class="guide-band-actions">
+                        <a href="index.html#contact" class="btn btn-primary">Décrire le symptôme</a>
+                        <a href="index.html#montages" class="link-on-ink">Voir les réalisations de l'atelier</a>
                     </div>
-
-                    <!-- Tip 3: Windows Updates -->
-                    <div class="faq-card">
-
-                        <div class="faq-header">
-                            <div class="icon-box"><i class="fa-brands fa-windows"></i></div>
-                            <h3>Mises à jour ?</h3>
-                        </div>
-                        <div class="card-meta">
-                            <span class="meta-badge time"><i class="fa-regular fa-clock"></i> 5 min</span>
-                            <span class="meta-badge freq"><i class="fa-solid fa-rotate-right"></i> Hebdo</span>
-                        </div>
-                        <div class="faq-body">
-                            <p>Garder Windows à jour est vital pour la sécurité et les performances.</p>
-                            <div class="solution-steps">
-                                <ol>
-                                    <li>Allez dans <strong>Paramètres > Windows Update</strong>.</li>
-                                    <li>Cliquez sur "Rechercher des mises à jour".</li>
-                                    <li>Allez aussi dans <strong>Options avancées > Mises à jour facultatives</strong>
-                                        (pilotes, etc.).</li>
-                                    <li>Installez tout et redémarrez si besoin.</li>
-                                </ol>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Tip 4: High Performance Mode -->
-                    <div class="faq-card">
-
-                        <div class="faq-header">
-                            <div class="icon-box"><i class="fa-solid fa-gauge-high"></i></div>
-                            <h3>Performances en jeu ?</h3>
-                        </div>
-                        <div class="card-meta">
-                            <span class="meta-badge time"><i class="fa-regular fa-clock"></i> 1 min</span>
-                            <span class="meta-badge freq"><i class="fa-solid fa-rotate-right"></i> 1 fois</span>
-                        </div>
-                        <div class="faq-body">
-                            <p>Assurez-vous que Windows ne bride pas votre PC.</p>
-                            <div class="solution-steps">
-                                <ol>
-                                    <li>Cherchez "Choisir un mode de gestion d'alimentation".</li>
-                                    <li>Sélectionnez <strong>Performances Élevées</strong>.</li>
-                                    <li>Si vous avez une carte Nvidia, activez le "Mode Gestion de l'alimentation :
-                                        Privilégier les performances maximales" dans le panneau de configuration Nvidia.
-                                    </li>
-                                </ol>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Tip 5: Refresh Rate -->
-                    <div class="faq-card">
-
-                        <div class="faq-header">
-                            <div class="icon-box"><i class="fa-solid fa-desktop"></i></div>
-                            <h3>Écran pas fluide ?</h3>
-                        </div>
-                        <div class="card-meta">
-                            <span class="meta-badge time"><i class="fa-regular fa-clock"></i> 30 sec</span>
-                            <span class="meta-badge freq"><i class="fa-solid fa-rotate-right"></i> 1 fois</span>
-                        </div>
-                        <div class="faq-body">
-                            <p>Avoir un écran 144Hz ne sert à rien si Windows est bloqué à 60Hz.</p>
-                            <div class="solution-steps">
-                                <ol>
-                                    <li>Clic droit sur le bureau > <strong>Paramètres d'affichage</strong>.</li>
-                                    <li>Descendez jusqu'à <strong>Affichage avancé</strong>.</li>
-                                    <li>Dans "Choisir une fréquence d'actualisation", sélectionnez le
-                                        <strong>maximum</strong> (144Hz, 165Hz...).
-                                    </li>
-                                </ol>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Tip 7: Xbox Game Bar -->
-                    <div class="faq-card">
-
-                        <div class="faq-header">
-                            <div class="icon-box"><i class="fa-brands fa-xbox"></i></div>
-                            <h3>Micro-lags en jeu ?</h3>
-                        </div>
-                        <div class="card-meta">
-                            <span class="meta-badge time"><i class="fa-regular fa-clock"></i> 1 min</span>
-                            <span class="meta-badge freq"><i class="fa-solid fa-rotate-right"></i> 1 fois</span>
-                        </div>
-                        <div class="faq-body">
-                            <p>L'overlay Xbox tourne en fond et peut causer des chutes de FPS.</p>
-                            <div class="solution-steps">
-                                <ol>
-                                    <li>Faites <kbd>Windows</kbd> + <kbd>I</kbd> pour ouvrir les paramètres.</li>
-                                    <li>Allez dans <strong>Jeux</strong> > <strong>Xbox Game Bar</strong>.</li>
-                                    <li><strong>Désactivez</strong> l'option "Ouvrir la Xbox Game Bar...".</li>
-                                </ol>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Tip 6: Game Mode -->
-                    <div class="faq-card">
-                        <div class="faq-header">
-                            <div class="icon-box"><i class="fa-solid fa-gamepad"></i></div>
-                            <h3>Mode Jeu activé ?</h3>
-                        </div>
-                        <div class="card-meta">
-                            <span class="meta-badge time"><i class="fa-regular fa-clock"></i> 30 sec</span>
-                            <span class="meta-badge freq"><i class="fa-solid fa-rotate-right"></i> 1 fois</span>
-                        </div>
-                        <div class="faq-body">
-                            <p>Windows possède un mode dédié qui coupe les tâches de fond inutiles quand vous jouez.</p>
-                            <div class="solution-steps">
-                                <ol>
-                                    <li>Ouvrez les paramètres (<kbd>Windows</kbd> + <kbd>I</kbd>).</li>
-                                    <li>Allez dans <strong>Jeux</strong> > <strong>Mode Jeu</strong>.</li>
-                                    <li>Basculez l'interrupteur sur <strong>Activé</strong>.</li>
-                                </ol>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Tip 8: DNS / Connection -->
-                    <div class="faq-card">
-                        <div class="faq-header">
-                            <div class="icon-box"><i class="fa-solid fa-wifi"></i></div>
-                            <h3>Meilleur Ping?</h3>
-                        </div>
-                        <div class="card-meta">
-                            <span class="meta-badge time"><i class="fa-regular fa-clock"></i> 2 min</span>
-                            <span class="meta-badge freq"><i class="fa-solid fa-rotate-right"></i> 1 fois</span>
-                        </div>
-                        <div class="faq-body">
-                            <p>Les DNS des opérateurs peuvent être lents. Ceux de Cloudflare (1.1.1.1) sont <strong>plus
-                                    rapides</strong> et <strong>plus privés</strong> (ne vendent pas vos données).</p>
-                            <div class="solution-steps">
-                                <ol>
-                                    <li>Faites <kbd>Windows</kbd> + <kbd>R</kbd>, tapez <span
-                                            class="code-wrapper"><code>ncpa.cpl</code><button class="copy-btn"
-                                                aria-label="Copier" data-copy="ncpa.cpl"><i
-                                                    class="fa-regular fa-copy"></i></button></span> et validez.</li>
-                                    <li>Clic droit sur votre connexion (Ethernet/Wi-Fi) > <strong>Propriétés</strong>.
-                                    </li>
-                                    <li>Double-cliquez sur <strong>Protocole Internet version 4 (TCP/IPv4)</strong>.
-                                    </li>
-                                    <li>Cochez "Utiliser l'adresse de serveur DNS suivante" et mettez :<br>
-                                        Préféré : <code>1.1.1.1</code> (Cloudflare)<br>
-                                        Auxiliaire : <code>1.0.0.1</code></li>
-                                </ol>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Tip 9: Visual Effects -->
-                    <div class="faq-card">
-                        <div class="faq-header">
-                            <div class="icon-box"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
-                            <h3>PC plus réactif ?</h3>
-                        </div>
-                        <div class="card-meta">
-                            <span class="meta-badge time"><i class="fa-regular fa-clock"></i> 1 min</span>
-                            <span class="meta-badge freq"><i class="fa-solid fa-rotate-right"></i> 1 fois</span>
-                        </div>
-                        <div class="faq-body">
-                            <p>Les animations de fenêtres donnent une impression de lourdeur. Désactivez-les pour un
-                                Windows instantané.</p>
-                            <div class="solution-steps">
-                                <ol>
-                                    <li>Faites <kbd>Windows</kbd> + <kbd>R</kbd>, tapez <span
-                                            class="code-wrapper"><code>sysdm.cpl</code><button class="copy-btn"
-                                                aria-label="Copier" data-copy="sysdm.cpl"><i
-                                                    class="fa-regular fa-copy"></i></button></span> et validez.</li>
-                                    <li>Onglet <strong>Paramètres système avancés</strong> > Performances >
-                                        <strong>Paramètres</strong>.
-                                    </li>
-                                    <li>Sélectionnez <strong>Ajuster afin d'obtenir les meilleures performances</strong>
-                                        (gardez "Lisser les polices..." pour la lisibilité).</li>
-                                </ol>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="guide-cta">
-                    <h3>Besoin d'un nettoyage complet ?</h3>
-                    <p>Si votre PC rame toujours, il a peut-être besoin d'un dépoussiérage ou d'une maintenance
-                        approfondie.</p>
-                    <a href="index.html#contact" class="btn btn-primary">Me contacter</a>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2025 PC sur Mesure. Tous droits réservés.</p>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="mono">© 2026 Jacques Tirot · PC sur mesure, Bordeaux</p>
+            <ul class="footer-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#prestations">Prestations</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="mailto:jacques.tirot@outlook.com">jacques.tirot@outlook.com</a></li>
+            </ul>
         </div>
     </footer>
 
-    <button class="back-to-top" aria-label="Retour en haut"></button>
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 
 </html>

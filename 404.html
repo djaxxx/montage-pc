@@ -4,54 +4,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Page Non Trouvée | PC Pro</title>
+    <title>Page introuvable (404) | PC sur mesure — Jacques Tirot</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 </head>
 
 <body>
-    <div class="cursor-particle-container"></div>
-    <header class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="logo">PC<span class="highlight">Pro</span></a>
-            <nav>
-                <ul class="nav-menu">
-                    <li><a href="index.html" class="nav-link">Accueil</a></li>
-                    <li><a href="guide-optimisation.html" class="nav-link">Guide</a></li>
-                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+    <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="PC sur mesure — Accueil">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span class="brand-name">PC sur mesure</span>
+                <span class="brand-city">Bordeaux</span>
+            </a>
+            <nav class="site-nav" aria-label="Navigation principale">
+                <ul class="nav-links">
+                    <li><a href="index.html#prestations" class="nav-link">Prestations</a></li>
+                    <li><a href="guide-optimisation.html" class="nav-link">Guide Windows</a></li>
                 </ul>
+                <a href="index.html#contact" class="btn btn-primary btn-compact nav-cta">Contact</a>
             </nav>
         </div>
     </header>
 
-    <main>
-        <section class="hero" style="min-height: 100vh;">
-            <div class="hero-bg-elements">
-                <div class="circle circle-1"></div>
-                <div class="circle circle-2" style="background: var(--secondary);"></div>
+    <main id="main" class="not-found">
+        <div class="container not-found-inner">
+            <p class="not-found-code">ERREUR 404</p>
+            <h1>Cette page n'existe pas ou a été déplacée.</h1>
+            <p>Le lien suivi n'est plus valable. Vous pouvez revenir à la présentation de l'atelier ou consulter la
+                checklist gratuite d'optimisation Windows.</p>
+            <div class="hero-actions">
+                <a href="index.html" class="btn btn-primary">Retourner à l'accueil</a>
+                <a href="guide-optimisation.html" class="btn btn-secondary">Ouvrir le guide Windows</a>
             </div>
-            <div class="hero-overlay"></div>
-            <div class="hero-content">
-                <h1 class="hero-title">
-                    <span class="title-line" style="font-size: 8rem; color: var(--primary);">404</span>
-                </h1>
-                <p class="hero-subtitle">Oups ! Cette page s'est perdue dans le cloud.</p>
-                <p class="hero-description">
-                    La page que vous recherchez n'existe pas ou a été déplacée.
-                </p>
-                <div class="hero-buttons">
-                    <a href="index.html" class="btn btn-primary">Retour à l'accueil</a>
-                </div>
-            </div>
-        </section>
+        </div>
     </main>
 
-    <script src="script.js"></script>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="mono">© 2026 Jacques Tirot · PC sur mesure, Bordeaux</p>
+            <ul class="footer-links">
+                <li><a href="mailto:jacques.tirot@outlook.com">jacques.tirot@outlook.com</a></li>
+            </ul>
+        </div>
+    </footer>
 </body>
 
 </html>

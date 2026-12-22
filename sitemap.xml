@@ -3,29 +3,29 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://djaxxx.github.io/montage-pc/</loc>
-    <lastmod>2026-01-03</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://djaxxx.github.io/montage-pc/images/setup1.png</image:loc>
-      <image:title>Setup Gaming RGB avec RTX 5070</image:title>
+      <image:loc>https://djaxxx.github.io/montage-pc/images/build-01-panoramique-blanc.jpg</image:loc>
+      <image:title>Tour panoramique blanche avec RTX 5070</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://djaxxx.github.io/montage-pc/images/setup2.jpg</image:loc>
-      <image:title>Setup Workstation Pro avec RTX 4070</image:title>
+      <image:loc>https://djaxxx.github.io/montage-pc/images/build-02-fractal-noyer.jpg</image:loc>
+      <image:title>Fractal Design North noir et noyer</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://djaxxx.github.io/montage-pc/images/setup3.jpg</image:loc>
-      <image:title>Setup Watercooling Custom White</image:title>
+      <image:loc>https://djaxxx.github.io/montage-pc/images/build-03-blanc-aio.jpg</image:loc>
+      <image:title>Tour blanche avec AIO Thermalright et RTX 5070 Ti</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://djaxxx.github.io/montage-pc/images/setup4.jpg</image:loc>
-      <image:title>Setup Gaming Full HD</image:title>
+      <image:loc>https://djaxxx.github.io/montage-pc/images/build-04-mesh-noir.jpg</image:loc>
+      <image:title>Tour noire compacte façade mesh RTX 5060 Ti</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://djaxxx.github.io/montage-pc/guide-optimisation.html</loc>
-    <lastmod>2025-12-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
