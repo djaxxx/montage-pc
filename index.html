@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Montage PC sur mesure à Bordeaux &amp; maintenance | Jacques Tirot</title>
+    <title>Montage PC sur mesure à Bordeaux &amp; banc 3D | Jacques Tirot</title>
     <meta name="description"
-        content="Montage PC sur mesure à Bordeaux et envoi France : choix des composants sans marge cachée, câblage propre, entretien PC portable et optimisation Windows.">
+        content="Montage PC sur mesure à Bordeaux et envoi France : explorez l'architecture d'une tour en 3D, choisissez vos pièces sans marge cachée et entretenez votre PC portable.">
     <meta name="author" content="Jacques Tirot">
     <meta name="google-site-verification" content="jKaFR0q-_-6tGr4zbRWIAjlNYF6Yvpjjh0VHNyRGQ-E">
     <link rel="canonical" href="https://djaxxx.github.io/montage-pc/">
@@ -14,7 +14,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
 
-    <meta property="og:title" content="Montage PC sur mesure à Bordeaux &amp; maintenance | Jacques Tirot">
+    <meta property="og:title" content="Montage PC sur mesure à Bordeaux &amp; banc 3D | Jacques Tirot">
     <meta property="og:description"
         content="Choix des pièces sans commission, assemblage soigné, tests sous charge et entretien de PC portables. Bordeaux et envoi protégé en France.">
     <meta property="og:type" content="website">
@@ -27,15 +27,24 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Montage PC sur mesure à Bordeaux | Jacques Tirot">
     <meta name="twitter:description"
-        content="Assemblage PC gaming et création, conseil composants sans marge cachée et nettoyage PC portable.">
+        content="Assemblage PC gaming et création, tour 3D interactive, conseil composants sans marge cachée et nettoyage PC portable.">
     <meta name="twitter:image" content="https://djaxxx.github.io/montage-pc/images/og-cover.jpg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+    </script>
 
     <script type="application/ld+json">
     {
@@ -114,7 +123,7 @@
                     <li><a href="#methode" class="nav-link">Méthode</a></li>
                     <li><a href="guide-optimisation.html" class="nav-link">Guide Windows</a></li>
                 </ul>
-                <a href="#contact" class="btn btn-primary btn-compact nav-cta">Parler de mon projet</a>
+                <a href="#contact" class="btn btn-primary btn-compact nav-cta">Lancer un devis</a>
             </nav>
 
             <button type="button" class="menu-toggle" id="menu-open" aria-haspopup="dialog"
@@ -142,7 +151,7 @@
                 <li><a href="#faq">Questions fréquentes</a></li>
             </ul>
             <div class="mobile-drawer-footer">
-                <a href="#contact" class="btn btn-primary">Parler de mon projet</a>
+                <a href="#contact" class="btn btn-primary">Lancer un devis</a>
                 <a href="mailto:jacques.tirot@outlook.com" class="prose-link mono">jacques.tirot@outlook.com</a>
             </div>
         </div>
@@ -152,33 +161,70 @@
         <section class="hero" aria-labelledby="hero-title">
             <div class="container hero-grid">
                 <div class="hero-copy">
-                    <p class="eyebrow">Bordeaux · Montage PC &amp; maintenance</p>
-                    <h1 id="hero-title">Un PC monté proprement, silencieux et fait pour durer.</h1>
+                    <p class="eyebrow eyebrow-accent">Bordeaux · Montage &amp; banc d'essai</p>
+                    <h1 id="hero-title">Des PC qui tournent fort. Sans bruit, sans arnaque.</h1>
                     <p class="hero-lead">
-                        Je vous aide à choisir vos pièces sans marge cachée, j'assemble votre tour avec un câblage
-                        propre, je règle le BIOS et Windows, et je vérifie les températures sous charge avant remise.
-                        Je m'occupe aussi des PC portables qui chauffent ou ralentissent.
+                        Je choisis vos pièces avec vous sans commission, j'assemble la tour proprement, je règle le BIOS
+                        et Windows, et je teste tout en charge. Je remets aussi d'aplomb les PC portables qui chauffent.
                     </p>
                     <div class="hero-actions">
                         <a href="#contact" class="btn btn-primary">Préparer ma demande</a>
-                        <a href="guide-optimisation.html" class="btn btn-ghost">Lire le guide Windows gratuit</a>
+                        <a href="guide-optimisation.html" class="btn btn-ghost">Checklist Windows gratuite</a>
                     </div>
+                    <p class="hero-hint">
+                        <span>Banc 3D interactif :</span>
+                        <span>Glisser 360°</span>
+                        <span>Vue éclatée</span>
+                        <span>3 styles réels</span>
+                    </p>
                 </div>
 
-                <figure class="hero-media">
-                    <div class="hero-frame">
-                        <picture>
-                            <source srcset="images/build-01-panoramique-blanc.webp" type="image/webp">
-                            <img src="images/build-01-panoramique-blanc.jpg"
-                                alt="Tour panoramique blanche Antec assemblée avec carte mère Aorus blanche, watercooling tout-en-un 240 mm et carte graphique GeForce RTX blanche"
-                                width="960" height="1200" fetchpriority="high">
-                        </picture>
+                <div class="workbench" id="pc3d-stage" aria-label="Maquette 3D interactive d'une tour PC">
+                    <div class="workbench-bar-top">
+                        <span class="mono">BANC 3D · ATX</span>
+                        <div class="workbench-controls">
+                            <div class="seg-group" role="group" aria-label="Style de boîtier">
+                                <button type="button" class="wb-btn" data-pc-style="noyer" aria-pressed="true">Noyer</button>
+                                <button type="button" class="wb-btn" data-pc-style="blanc" aria-pressed="false">Blanc</button>
+                                <button type="button" class="wb-btn" data-pc-style="mesh" aria-pressed="false">Mesh</button>
+                            </div>
+                        </div>
                     </div>
-                    <figcaption class="hero-caption">
-                        <span class="mono">Fiche 01 · Panoramique blanc · RTX 5070</span>
-                        <button type="button" class="hero-caption-action" data-open-build="0">Voir la fiche</button>
-                    </figcaption>
-                </figure>
+
+                    <div class="pc3d-viewport">
+                        <div id="pc3d-mount" class="pc3d-mount"></div>
+                        <div id="pc3d-fallback" class="pc3d-fallback">
+                            <picture>
+                                <source srcset="images/build-01-panoramique-blanc.webp" type="image/webp">
+                                <img src="images/build-01-panoramique-blanc.jpg"
+                                    alt="Tour panoramique blanche assemblée avec RTX 5070 et AIO 240 mm"
+                                    width="960" height="1200" fetchpriority="high">
+                            </picture>
+                        </div>
+                    </div>
+
+                    <div class="workbench-toolbar">
+                        <div class="workbench-controls">
+                            <button type="button" class="wb-toggle" id="pc3d-explode" aria-pressed="false">Vue éclatée</button>
+                            <button type="button" class="wb-toggle" id="pc3d-flow" aria-pressed="false">Flux d'air</button>
+                        </div>
+                        <button type="button" class="wb-btn" id="pc3d-reset">Recentrer</button>
+                    </div>
+
+                    <div class="workbench-parts" role="group" aria-label="Inspecter un composant">
+                        <button type="button" class="wb-toggle" data-pc-part="case" aria-pressed="false">Boîtier</button>
+                        <button type="button" class="wb-toggle" data-pc-part="gpu" aria-pressed="false">GPU</button>
+                        <button type="button" class="wb-toggle" data-pc-part="cooler" aria-pressed="false">AIO / CPU</button>
+                        <button type="button" class="wb-toggle" data-pc-part="ram" aria-pressed="false">RAM</button>
+                        <button type="button" class="wb-toggle" data-pc-part="mobo" aria-pressed="false">Carte mère</button>
+                        <button type="button" class="wb-toggle" data-pc-part="psu" aria-pressed="false">Alim</button>
+                    </div>
+
+                    <div class="workbench-readout" aria-live="polite">
+                        <span class="readout-name" id="pc3d-part-name">Explorer la tour</span>
+                        <p class="readout-text" id="pc3d-part-text">Glissez pour tourner à 360°, activez la vue éclatée ou cliquez un composant.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -186,19 +232,16 @@
             <div class="container">
                 <div class="commitments-grid">
                     <div class="commitment-item">
-                        <p class="commitment-title">Pièces à votre nom</p>
-                        <p class="commitment-text">Vous commandez directement vos composants : zéro commission ajoutée
-                            et factures constructeurs conservées chez vous.</p>
+                        <p class="commitment-title">0 % marge sur les pièces</p>
+                        <p class="commitment-text">Vous achetez directement vos composants : factures et garanties constructeurs restent à votre nom.</p>
                     </div>
                     <div class="commitment-item">
-                        <p class="commitment-title">Réglé et testé avant remise</p>
-                        <p class="commitment-text">Profil RAM activé, courbes de ventilation calmes, pilotes à jour et
-                            contrôle thermique en charge réelle.</p>
+                        <p class="commitment-title">Réglé et testé en charge</p>
+                        <p class="commitment-text">Profil RAM activé, courbes ventilateurs calmes, pilotes à jour et relevé thermique avant remise.</p>
                     </div>
                     <div class="commitment-item">
                         <p class="commitment-title">Bordeaux ou envoi France</p>
-                        <p class="commitment-text">Remise en main propre sur Bordeaux et alentours, ou expédition avec
-                            calage interne adapté au transport.</p>
+                        <p class="commitment-text">Remise en main propre sur Bordeaux et alentours, ou expédition protégée avec calage interne.</p>
                     </div>
                 </div>
             </div>
@@ -209,24 +252,23 @@
                 <div class="section-head">
                     <div>
                         <p class="eyebrow">Prestations</p>
-                        <h2 id="prestations-title">Ce que je fais concrètement pour votre machine</h2>
+                        <h2 id="prestations-title">Ce que je règle pour votre machine</h2>
                     </div>
                     <p class="section-intro">
-                        Chaque intervention fait l'objet d'un devis ferme avant que je touche à une vis. Si un simple
-                        réglage suffit, je vous le dis plutôt que de vous vendre un remplacement.
+                        Devis ferme avant de toucher une vis. Si un simple nettoyage ou réglage suffit, je vous le dis au
+                        lieu de pousser une dépense inutile.
                     </p>
                 </div>
 
                 <div class="matrix-2">
                     <article class="service-cell">
-                        <span class="service-index">01 · Tour neuve</span>
+                        <span class="service-index">MOD-01 · Tour neuve</span>
                         <h3>Montage PC sur mesure</h3>
-                        <p>Pour jouer en 1080p, 1440p ou 4K, monter de la vidéo, travailler sur Blender ou simplement
-                            avoir une machine fiable et discrète.</p>
+                        <p>Gaming 1080p / 1440p / 4K, montage vidéo, 3D ou tour silencieuse pour bosser au calme.</p>
                         <ul class="service-includes">
-                            <li>Assemblage complet et câblage arrière soigné</li>
-                            <li>Mise à jour BIOS, activation XMP / EXPO et courbes ventilateurs</li>
-                            <li>Installation Windows propre, pilotes à jour et tests sous charge</li>
+                            <li>Assemblage complet et câblage arrière rangé</li>
+                            <li>Mise à jour BIOS, profil XMP / EXPO et courbes ventilateurs</li>
+                            <li>Windows propre, pilotes à jour et tests sous charge</li>
                         </ul>
                         <div class="service-action">
                             <button type="button" class="text-link-action" data-preset-need="Monter un PC neuf">
@@ -239,14 +281,13 @@
                     </article>
 
                     <article class="service-cell">
-                        <span class="service-index">02 · Avant achat</span>
+                        <span class="service-index">MOD-02 · Avant achat</span>
                         <h3>Liste de composants &amp; conseil</h3>
-                        <p>Vous avez un budget précis et vous voulez éviter une alimentation médiocre, un boîtier étouffé
-                            ou un processeur mal assorti à la carte graphique.</p>
+                        <p>Évitez une alim fragile, un boîtier étouffé ou un processeur mal équilibré avec votre carte graphique.</p>
                         <ul class="service-includes">
-                            <li>Liste pièce par pièce adaptée à vos jeux ou logiciels</li>
-                            <li>Vérification des dimensions, sockets, puissances et flux d'air</li>
-                            <li>Vous commandez librement là où le prix vous convient</li>
+                            <li>Sélection pièce par pièce calée sur votre vrai budget</li>
+                            <li>Compatibilité dimensions, sockets, puissances et flux d'air</li>
+                            <li>Commande directe chez le marchand de votre choix</li>
                         </ul>
                         <div class="service-action">
                             <button type="button" class="text-link-action" data-preset-need="Conseil liste composants">
@@ -259,14 +300,13 @@
                     </article>
 
                     <article class="service-cell">
-                        <span class="service-index">03 · PC portables</span>
+                        <span class="service-index">MOD-03 · PC portables</span>
                         <h3>Entretien, chauffe &amp; silence</h3>
-                        <p>Quand un PC portable souffle à fond dès l'ouverture du navigateur, perd des images en jeu ou
-                            brûle sous le clavier, c'est presque toujours la poussière ou la pâte thermique sèche.</p>
+                        <p>Ventilo à fond dès Chrome ouvert, chutes d'images en jeu ou clavier brûlant : poussière et pâte sèche dans la majorité des cas.</p>
                         <ul class="service-includes">
-                            <li>Démontage soigné, dépoussiérage des radiateurs et ventilateurs</li>
-                            <li>Remplacement de la pâte thermique par une pâte durable</li>
-                            <li>Ajout de SSD ou RAM et vérification des températures</li>
+                            <li>Démontage soigné et dépoussiérage des radiateurs</li>
+                            <li>Pâte thermique neuve et durable</li>
+                            <li>Upgrade SSD / RAM et contrôle des températures</li>
                         </ul>
                         <div class="service-action">
                             <button type="button" class="text-link-action" data-preset-need="Entretien PC portable">
@@ -279,14 +319,13 @@
                     </article>
 
                     <article class="service-cell">
-                        <span class="service-index">04 · Logiciel &amp; upgrade</span>
-                        <h3>Dépannage &amp; remise à neuf Windows</h3>
-                        <p>Pour un PC encombré de logiciels préinstallés, une mise à niveau de carte graphique ou de
-                            stockage, ou un écran qui semble bloqué à 60 Hz.</p>
+                        <span class="service-index">MOD-04 · Logiciel &amp; upgrade</span>
+                        <h3>Dépannage &amp; Windows propre</h3>
+                        <p>Machine ralentie par des logiciels préinstallés, upgrade GPU/SSD, ou écran coincé en 60 Hz.</p>
                         <ul class="service-includes">
                             <li>Réinstallation propre de Windows 11 sans bloatware</li>
-                            <li>Diagnostic matériel (disque, mémoire, températures, alimentation)</li>
-                            <li>Réglages de stabilité, pilotes GPU propres et sauvegarde préalable</li>
+                            <li>Diagnostic disque, RAM, températures et alimentation</li>
+                            <li>Sauvegarde préalable et pilotes graphiques propres</li>
                         </ul>
                         <div class="service-action">
                             <button type="button" class="text-link-action" data-preset-need="Optimisation ou dépannage">
@@ -306,11 +345,11 @@
                 <div class="section-head">
                     <div>
                         <p class="eyebrow">Réalisations</p>
-                        <h2 id="montages-title">Quatre montages récents sortis de l'atelier</h2>
+                        <h2 id="montages-title">Quatre vraies machines sorties de l'établi</h2>
                     </div>
                     <p class="section-intro">
-                        Photos prises telles quelles à la remise, sans retouche studio. Cliquez sur une machine pour
-                        agrandir la photo et lire les choix techniques.
+                        Photos prises à la remise sans retouche studio. Cliquez sur une machine pour l'agrandir et voir
+                        les choix techniques.
                     </p>
                 </div>
 
@@ -318,7 +357,7 @@
                     <article class="build-sheet">
                         <div class="build-meta-row">
                             <span>FICHE 01</span>
-                            <span>1440p · Tour panoramique blanche</span>
+                            <span>1440p · Panoramique blanc</span>
                         </div>
                         <button type="button" class="build-photo-btn ratio-4-5" data-open-build="0"
                             aria-label="Ouvrir la fiche 01 : Tour panoramique blanche RTX 5070">
@@ -334,8 +373,7 @@
                                 <h3>Tour blanche panoramique</h3>
                                 <button type="button" class="text-link-action mono" data-open-build="0">Détails</button>
                             </div>
-                            <p class="build-note">Flux d'air vertical par trois ventilateurs bas vers un AIO blanc
-                                240 mm en haut. Câblage sobre avec passage direct sous la carte graphique.</p>
+                            <p class="build-note">Flux d'air vertical par trois ventilateurs bas vers un AIO blanc 240 mm en haut. Câblage direct sous la carte graphique.</p>
                             <p class="spec-line">RTX 5070 · Core i5-14600KF · 32 Go DDR5</p>
                         </div>
                     </article>
@@ -343,7 +381,7 @@
                     <article class="build-sheet">
                         <div class="build-meta-row">
                             <span>FICHE 02</span>
-                            <span>Création &amp; jeu · Format sobre bois</span>
+                            <span>Création &amp; jeu · Bois noyer</span>
                         </div>
                         <button type="button" class="build-photo-btn ratio-4-5" data-open-build="1"
                             aria-label="Ouvrir la fiche 02 : Fractal Design North noir et noyer">
@@ -359,8 +397,7 @@
                                 <h3>Fractal North noir &amp; noyer</h3>
                                 <button type="button" class="text-link-action mono" data-open-build="1">Détails</button>
                             </div>
-                            <p class="build-note">Machine pensée pour rester posée dans un salon ou un bureau sans
-                                look tapageur. Façade ouverte à lattes en bois pour une bonne aspiration.</p>
+                            <p class="build-note">Tour sobre posée dans un salon ou bureau. Façade ouverte à lattes en bois pour une bonne aspiration sans bruit.</p>
                             <p class="spec-line">RTX 4070 Super · Ryzen 7 7800X3D · 32 Go DDR5</p>
                         </div>
                     </article>
@@ -368,7 +405,7 @@
                     <article class="build-sheet">
                         <div class="build-meta-row">
                             <span>FICHE 03</span>
-                            <span>Jeu silencieux · AIO Thermalright 360 mm</span>
+                            <span>Jeu silencieux · AIO Thermalright</span>
                         </div>
                         <button type="button" class="build-photo-btn ratio-4-3" data-open-build="2"
                             aria-label="Ouvrir la fiche 03 : Boîtier blanc à refroidissement liquide tout-en-un">
@@ -384,8 +421,7 @@
                                 <h3>Blanc &amp; noir sur AIO 360 mm</h3>
                                 <button type="button" class="text-link-action mono" data-open-build="2">Détails</button>
                             </div>
-                            <p class="build-note">Contraste assumé entre un châssis blanc, un kit tout-en-un
-                                Thermalright blanc et un GPU ASUS noir choisi pour son rapport prix/refroidissement.</p>
+                            <p class="build-note">Châssis blanc, kit tout-en-un Thermalright blanc et GPU ASUS noir choisi pour son refroidisseur efficace et son prix.</p>
                             <p class="spec-line">RTX 5070 Ti · Ryzen 7 7800X3D · 32 Go DDR5</p>
                         </div>
                     </article>
@@ -393,7 +429,7 @@
                     <article class="build-sheet">
                         <div class="build-meta-row">
                             <span>FICHE 04</span>
-                            <span>1080p · Châssis compact mesh</span>
+                            <span>1080p · Compact mesh</span>
                         </div>
                         <button type="button" class="build-photo-btn ratio-4-3" data-open-build="3"
                             aria-label="Ouvrir la fiche 04 : Tour noire compacte façade mesh">
@@ -409,8 +445,7 @@
                                 <h3>Tour noire compacte Full HD</h3>
                                 <button type="button" class="text-link-action mono" data-open-build="3">Détails</button>
                             </div>
-                            <p class="build-note">Budget orienté performance par euro : façade perforée pour garder le
-                                processeur et la carte graphique au frais sans surcoût esthétique.</p>
+                            <p class="build-note">Performance par euro prioritaire : façade perforée pour garder CPU et GPU au frais sans surcoût esthétique.</p>
                             <p class="spec-line">RTX 5060 Ti · Config gaming 1080p · Façade mesh</p>
                         </div>
                     </article>
@@ -423,67 +458,67 @@
                 <div class="section-head">
                     <div>
                         <p class="eyebrow">Méthode</p>
-                        <h2 id="methode-title">Comment se passe un montage du premier message à la remise</h2>
+                        <h2 id="methode-title">Du premier message au PC posé sur votre bureau</h2>
                     </div>
                     <p class="section-intro">
-                        Pas de commande à l'aveugle ni de jargon inutile : vous savez exactement ce qui rentre dans le
-                        boîtier et combien vous payez avant le démarrage.
+                        Vous savez exactement ce qui rentre dans le boîtier et combien coûte l'intervention avant que je
+                        commence.
                     </p>
                 </div>
 
                 <ol class="steps-list">
                     <li class="step-item">
-                        <span class="step-num">01</span>
-                        <h3>Échange sur votre usage</h3>
-                        <p>Jeux visés, logiciels, définition d'écran, place sur le bureau et niveau de silence souhaité.</p>
+                        <span class="step-num">STEP 01</span>
+                        <h3>Votre usage</h3>
+                        <p>Jeux, logiciels, définition d'écran, place sur le bureau et niveau de bruit toléré.</p>
                     </li>
                     <li class="step-item">
-                        <span class="step-num">02</span>
-                        <h3>Liste &amp; devis ferme</h3>
-                        <p>Vous recevez une liste vérifiée avec liens indicatifs. Vous commandez directement vos pièces.</p>
+                        <span class="step-num">STEP 02</span>
+                        <h3>Liste &amp; devis</h3>
+                        <p>Liste vérifiée avec liens indicatifs. Vous commandez directement vos pièces.</p>
                     </li>
                     <li class="step-item">
-                        <span class="step-num">03</span>
+                        <span class="step-num">STEP 03</span>
                         <h3>Montage &amp; tests</h3>
-                        <p>Assemblage propre, profil RAM, courbes de ventilation calmes et contrôle des températures en charge.</p>
+                        <p>Câblage propre, XMP / EXPO actif, ventilation calme et vérification températures en charge.</p>
                     </li>
                     <li class="step-item">
-                        <span class="step-num">04</span>
-                        <h3>Remise &amp; explications</h3>
-                        <p>Photos de l'intérieur avant fermeture, remise sur Bordeaux ou envoi protégé, et rappels simples d'entretien.</p>
+                        <span class="step-num">STEP 04</span>
+                        <h3>Remise</h3>
+                        <p>Photos internes avant fermeture, main propre à Bordeaux ou envoi calé, conseils d'entretien.</p>
                     </li>
                 </ol>
 
                 <div class="table-wrap">
                     <table class="compare-table">
-                        <caption>Différences concrètes entre un PC pré-monté de grande surface et un montage sur mesure</caption>
+                        <caption>Pré-monté de grande surface vs montage sur mesure ici</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Critère</th>
                                 <th scope="col">Pré-monté générique</th>
-                                <th scope="col">Montage ici</th>
+                                <th scope="col">Monté ici</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <th scope="row">Alimentation &amp; refroidissement</th>
+                                <th scope="row">Alim &amp; refroidissement</th>
                                 <td>Souvent des modèles d'entrée de gamme pour tenir le prix affiché.</td>
-                                <td class="col-atelier">Références fiables, dimensionnées pour durer et rester silencieuses.</td>
+                                <td class="col-atelier">Références fiables, calibrées pour durer et rester silencieuses.</td>
                             </tr>
                             <tr>
                                 <th scope="row">Marge sur les pièces</th>
-                                <td>Incluse dans le prix final sans détail composant par composant.</td>
-                                <td class="col-atelier">0 % : vous payez vos pièces directement au prix marchand.</td>
+                                <td>Fondue dans le prix global sans détail transparent.</td>
+                                <td class="col-atelier">0 % : vous payez vos pièces au prix marchand direct.</td>
                             </tr>
                             <tr>
                                 <th scope="row">Factures &amp; garanties</th>
-                                <td>Un seul dossier vendeur, boîtes d'origine rarement fournies.</td>
-                                <td class="col-atelier">Chaque facture constructeur est à votre nom, boîtes restituées si souhaité.</td>
+                                <td>Un seul intermédiaire vendeur, boîtes rarement rendues.</td>
+                                <td class="col-atelier">Chaque facture constructeur à votre nom, boîtes rendues si souhaité.</td>
                             </tr>
                             <tr>
                                 <th scope="row">Système installé</th>
-                                <td>Essais antivirus, utilitaires constructeurs et tâches inutiles en fond.</td>
-                                <td class="col-atelier">Windows propre, pilotes à jour, fréquence d'écran réglée au maximum.</td>
+                                <td>Essais antivirus, utilitaires et tâches superflues.</td>
+                                <td class="col-atelier">Windows propre, pilotes à jour, écran réglé à sa fréquence max.</td>
                             </tr>
                         </tbody>
                     </table>
@@ -494,7 +529,7 @@
         <section class="section section-tight section-surface" aria-labelledby="qui-title">
             <div class="container about-grid">
                 <div>
-                    <p class="eyebrow">Qui monte votre PC</p>
+                    <p class="eyebrow">Qui s'occupe de votre PC</p>
                     <h2 id="qui-title">Jacques Tirot</h2>
                     <dl class="about-facts">
                         <div class="about-fact">
@@ -502,29 +537,29 @@
                             <dd>Bordeaux &amp; alentours (envoi France)</dd>
                         </div>
                         <div class="about-fact">
-                            <dt>Formation</dt>
+                            <dt>Profil</dt>
                             <dd>Management des SI · Epitech Digital</dd>
                         </div>
                         <div class="about-fact">
-                            <dt>Contact direct</dt>
+                            <dt>Email</dt>
                             <dd><a href="mailto:jacques.tirot@outlook.com" class="prose-link">jacques.tirot@outlook.com</a></dd>
                         </div>
                     </dl>
                 </div>
                 <div class="about-copy">
                     <p>
-                        Je ne suis ni une grande enseigne ni un service client à tickets. Je monte, j'entretiens et
-                        j'optimise des ordinateurs fixes et portables à Bordeaux pour des joueurs, des étudiants et des
-                        créateurs qui veulent une machine saine sans se faire vendre des composants inutiles.
+                        Pas de boutique vitrine ni de tickets anonymes. Je monte, j'entretiens et je règle des PC fixes
+                        et portables à Bordeaux pour des joueurs, étudiants et créateurs qui veulent une machine saine
+                        sans se faire vendre des pièces inutiles.
                     </p>
                     <p>
-                        Mon obsession quand je ferme un boîtier, c'est ce qu'on ne voit pas au premier regard : un
-                        câblage propre qui n'étouffe pas le flux d'air, des ventilateurs qui savent rester discrets sur
-                        le bureau, et un Windows débarrassé des logiciels parasites dès le premier démarrage.
+                        Ce qui fait la différence, c'est ce qu'on ne regarde jamais sur la fiche technique : un câblage
+                        qui laisse respirer la carte graphique, des ventilateurs calmes au repos et un Windows nettoyé
+                        dès le premier boot.
                     </p>
                     <p>
-                        Si vous avez juste besoin d'un avis rapide sur un panier ou un PC portable qui chauffe, écrivez
-                        simplement : je vous réponds franchement, même si vous n'avez rien à commander chez moi.
+                        Besoin d'un avis rapide sur un panier ou un portable qui chauffe ? Envoyez-moi un message : je
+                        réponds franchement, même si vous le montez vous-même ensuite.
                     </p>
                 </div>
             </div>
@@ -545,19 +580,19 @@
                 <div class="guide-band">
                     <div>
                         <p class="eyebrow">Ressource gratuite</p>
-                        <h2 id="guide-band-title">Votre PC rame ? Testez d'abord ces 9 vérifications avant de payer quoi que ce soit.</h2>
+                        <h2 id="guide-band-title">Votre PC rame ? Testez d'abord ces 9 points avant de payer quoi que ce soit.</h2>
                         <p>
-                            J'ai regroupé les réglages qui font réellement la différence sur Windows 10 et 11 sous forme
-                            de checklist interactive. Votre avancement reste enregistré dans votre navigateur.
+                            Checklist interactive pour Windows 10 et 11 : aucun logiciel douteux, sauvegardée dans votre
+                            navigateur, avec les nuances qu'on lit rarement.
                         </p>
                     </div>
                     <div class="guide-band-actions">
                         <ul class="guide-band-list">
                             <li>01 · Démarrage, fichiers temporaires, pilotes</li>
-                            <li>02 · Fréquence 144 Hz, Mode Jeu et alimentation</li>
-                            <li>03 · DNS et effets visuels, sans mythes gaming</li>
+                            <li>02 · 144 Hz, Mode Jeu et alimentation</li>
+                            <li>03 · DNS et effets visuels, sans mythes</li>
                         </ul>
-                        <a href="guide-optimisation.html" class="btn btn-primary">Ouvrir la checklist Windows</a>
+                        <a href="guide-optimisation.html" class="btn btn-ink">Ouvrir la checklist Windows</a>
                     </div>
                 </div>
             </div>
@@ -567,7 +602,7 @@
             <div class="container faq-layout">
                 <div>
                     <p class="eyebrow">Questions fréquentes</p>
-                    <h2 id="faq-title">Avant de m'écrire</h2>
+                    <h2 id="faq-title">Avant d'écrire</h2>
                 </div>
                 <div class="faq-list">
                     <details class="faq-item">
@@ -575,45 +610,41 @@
                             <span>Puis-je venir avec mes pièces déjà achetées ?</span>
                             <span class="faq-plus" aria-hidden="true">+</span>
                         </summary>
-                        <p class="faq-answer">Oui. Envoyez-moi simplement la liste ou les photos des cartons pour que
-                            je vérifie la compatibilité avant le montage et que vous ne restiez pas bloqué par une
-                            pièce manquante.</p>
+                        <p class="faq-answer">Oui. Envoyez-moi la liste ou les photos des boîtes pour que je valide la
+                            compatibilité avant le montage et qu'il ne manque rien le jour J.</p>
                     </details>
                     <details class="faq-item">
                         <summary>
                             <span>Combien coûte un montage ou un nettoyage ?</span>
                             <span class="faq-plus" aria-hidden="true">+</span>
                         </summary>
-                        <p class="faq-answer">Le tarif de main-d'œuvre dépend de la complexité (boîtier standard ou
-                            panoramique, nombre de ventilateurs, installation Windows, démontage portable). Vous recevez
-                            toujours un devis ferme par email avant de valider, et zéro marge n'est prise sur les
-                            composants.</p>
+                        <p class="faq-answer">Ça dépend de la complexité (boîtier standard ou panoramique, nombre de
+                            ventilateurs, installation Windows, démontage portable). Vous avez toujours un devis ferme
+                            avant validation, et zéro marge sur les pièces.</p>
                     </details>
                     <details class="faq-item">
                         <summary>
-                            <span>Quel délai faut-il prévoir ?</span>
+                            <span>Quel délai prévoir ?</span>
                             <span class="faq-plus" aria-hidden="true">+</span>
                         </summary>
-                        <p class="faq-answer">Une fois les pièces réunies ou la machine déposée, nous fixons ensemble
-                            le créneau de remise selon la disponibilité du moment et le temps de test sous charge.</p>
+                        <p class="faq-answer">Une fois les pièces réunies ou la machine déposée, on fixe ensemble le
+                            créneau de remise selon la dispo et le temps de test sous charge.</p>
                     </details>
                     <details class="faq-item">
                         <summary>
-                            <span>Je n'y connais rien en matériel : est-ce un problème ?</span>
+                            <span>Je n'y connais rien en composants : c'est gênant ?</span>
                             <span class="faq-plus" aria-hidden="true">+</span>
                         </summary>
-                        <p class="faq-answer">Pas du tout. Il suffit de me donner votre budget approximatif, ce que vous
-                            faites sur l'ordinateur (jeux, montage, études) et si vous avez déjà l'écran. Je traduis
-                            tout en français clair.</p>
+                        <p class="faq-answer">Pas du tout. Donnez-moi juste votre budget, vos jeux ou logiciels et si
+                            vous avez déjà l'écran : je traduis tout en clair.</p>
                     </details>
                     <details class="faq-item">
                         <summary>
-                            <span>Intervenez-vous aussi sur les PC portables ?</span>
+                            <span>Vous prenez aussi les PC portables ?</span>
                             <span class="faq-plus" aria-hidden="true">+</span>
                         </summary>
-                        <p class="faq-answer">Oui : dépoussiérage complet des ventilateurs et radiateurs, remplacement
-                            de pâte thermique, ajout de SSD ou de RAM, et réinstallation propre de Windows quand le
-                            système est ralenti.</p>
+                        <p class="faq-answer">Oui : dépoussiérage complet des ventilateurs et radiateurs, pâte
+                            thermique neuve, ajout SSD ou RAM, et réinstallation Windows propre.</p>
                     </details>
                 </div>
             </div>
@@ -624,8 +655,8 @@
                 <div class="section-head-stack">
                     <p class="eyebrow">Contact</p>
                     <h2 id="contact-title">Décrivez votre besoin en 30 secondes</h2>
-                    <p class="section-intro">Cliquez sur ce qui vous correspond à gauche pour préremplir le sujet et
-                        guider votre message, ou écrivez directement par email.</p>
+                    <p class="section-intro">Sélectionnez vos choix à gauche pour préremplir le sujet, ou passez
+                        directement par email.</p>
                 </div>
 
                 <div class="contact-grid">
@@ -653,7 +684,7 @@
                         </fieldset>
 
                         <fieldset class="choice-group">
-                            <legend>2. Budget indicatif (si projet neuf)</legend>
+                            <legend>2. Budget indicatif</legend>
                             <div class="choice-options">
                                 <label class="choice-pill">
                                     <input type="radio" name="brief_budget" value="Moins de 900 €">
@@ -723,8 +754,7 @@
 
                             <div class="form-field form-field-full">
                                 <label for="subject">Sujet</label>
-                                <input type="text" id="subject" name="subject" required
-                                    value="Monter un PC neuf">
+                                <input type="text" id="subject" name="subject" required value="Monter un PC neuf">
                             </div>
 
                             <div class="form-field form-field-full">
@@ -793,6 +823,14 @@
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script>
     <script src="reviews.js" defer></script>
     <script src="script.js" defer></script>
+    <script type="module">
+        import { initPc3d } from './pc3d.js';
+        try {
+            initPc3d();
+        } catch {
+            document.getElementById('pc3d-fallback')?.removeAttribute('hidden');
+        }
+    </script>
 </body>
 
 </html>

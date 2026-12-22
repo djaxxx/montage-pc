@@ -1,40 +1,40 @@
 :root {
-    --bg-canvas: #f5f2eb;
-    --bg-surface: #fbf9f4;
-    --bg-subtle: #eae4d8;
-    --bg-ink: #1a1816;
+    --bg-canvas: #111110;
+    --bg-surface: #181816;
+    --bg-subtle: #23221f;
+    --bg-stage: #141412;
 
-    --fg-primary: #1a1816;
-    --fg-secondary: #47423c;
-    --fg-muted: #5c564e;
-    --fg-on-ink: #f5f2eb;
+    --fg-primary: #f2f0ea;
+    --fg-secondary: #bdb8ad;
+    --fg-muted: #969187;
+    --fg-on-accent: #111110;
 
-    --border-hairline: #d6cfc2;
-    --border-strong: #857c70;
+    --border-hairline: #2d2b27;
+    --border-strong: #706c63;
 
-    --accent: #a83e1f;
-    --accent-hover: #8c3218;
-    --accent-soft: rgba(168, 62, 31, 0.08);
-    --accent-fg: #fbf9f4;
+    --accent: #f25c24;
+    --accent-hover: #ff7440;
+    --accent-soft: rgba(242, 92, 36, 0.14);
+    --accent-fg: #111110;
 
-    --status-ok: #1e5c3a;
-    --status-ok-soft: #e6f0ea;
-    --status-err: #992626;
-    --status-err-soft: #f7e9e9;
+    --status-ok: #56bd7e;
+    --status-ok-soft: #17291f;
+    --status-err: #f27466;
+    --status-err-soft: #2e1917;
 
-    --font-display: 'Fraunces', serif;
+    --font-display: 'Bricolage Grotesque', sans-serif;
     --font-sans: 'IBM Plex Sans', sans-serif;
     --font-mono: 'IBM Plex Mono', monospace;
 
-    --text-display: clamp(2.15rem, 1.35rem + 2.6vw, 3.55rem);
-    --text-h2: clamp(1.6rem, 1.25rem + 1.05vw, 2.25rem);
+    --text-display: clamp(2.25rem, 1.35rem + 2.9vw, 3.85rem);
+    --text-h2: clamp(1.65rem, 1.25rem + 1.15vw, 2.35rem);
     --text-h3: 1.2rem;
     --text-body: 1rem;
     --text-ui: 0.9rem;
     --text-meta: 0.78rem;
 
-    --container: 74rem;
-    --gutter: clamp(1.1rem, 3.5vw, 2.5rem);
+    --container: 78rem;
+    --gutter: clamp(1.1rem, 3vw, 2.5rem);
 
     --radius-sm: 2px;
     --radius-md: 4px;
